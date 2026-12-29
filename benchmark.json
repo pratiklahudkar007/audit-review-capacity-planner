@@ -1,0 +1,656 @@
+{
+  "cases_per_run": 144,
+  "replicates": 24,
+  "results": {
+    "baseline": {
+      "holdout": {
+        "seed": 271,
+        "capacity": 3,
+        "absence": "none",
+        "methods": {
+          "greedy": {
+            "scheduled": 81,
+            "total_cases": 144,
+            "captured_value": 5455,
+            "total_value": 7272,
+            "slots": 90,
+            "utilization": 0.9,
+            "avg_wait": 0.6666666666666666,
+            "unscheduled_reasons": {
+              "Competing demand": 63
+            },
+            "workload": [
+              {
+                "analyst": "A1",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  1
+                ]
+              },
+              {
+                "analyst": "A2",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  3
+                ]
+              },
+              {
+                "analyst": "A3",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  2
+                ]
+              },
+              {
+                "analyst": "A4",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  2
+                ]
+              },
+              {
+                "analyst": "A5",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  1
+                ]
+              },
+              {
+                "analyst": "A6",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  0
+                ]
+              }
+            ],
+            "by_skill": [
+              {
+                "skill": "financial",
+                "total": 49,
+                "scheduled": 26
+              },
+              {
+                "skill": "privacy",
+                "total": 38,
+                "scheduled": 23
+              },
+              {
+                "skill": "model",
+                "total": 23,
+                "scheduled": 15
+              },
+              {
+                "skill": "procurement",
+                "total": 34,
+                "scheduled": 17
+              }
+            ]
+          },
+          "optimal": {
+            "scheduled": 90,
+            "total_cases": 144,
+            "captured_value": 6129,
+            "total_value": 7272,
+            "slots": 90,
+            "utilization": 1.0,
+            "avg_wait": 0.9444444444444444,
+            "unscheduled_reasons": {
+              "Competing demand": 54
+            },
+            "workload": [
+              {
+                "analyst": "A1",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  3
+                ]
+              },
+              {
+                "analyst": "A2",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  3
+                ]
+              },
+              {
+                "analyst": "A3",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  3
+                ]
+              },
+              {
+                "analyst": "A4",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  3
+                ]
+              },
+              {
+                "analyst": "A5",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  3
+                ]
+              },
+              {
+                "analyst": "A6",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  3
+                ]
+              }
+            ],
+            "by_skill": [
+              {
+                "skill": "financial",
+                "total": 49,
+                "scheduled": 31
+              },
+              {
+                "skill": "privacy",
+                "total": 38,
+                "scheduled": 22
+              },
+              {
+                "skill": "model",
+                "total": 23,
+                "scheduled": 16
+              },
+              {
+                "skill": "procurement",
+                "total": 34,
+                "scheduled": 21
+              }
+            ]
+          }
+        }
+      },
+      "replicated_means": {
+        "greedy": {
+          "scheduled": 85.16666666666667,
+          "captured_value": 5665.25,
+          "utilization": 0.9462962962962962,
+          "avg_wait": 0.7488863690451996
+        },
+        "optimal": {
+          "scheduled": 89.91666666666667,
+          "captured_value": 6323.083333333333,
+          "utilization": 0.9990740740740741,
+          "avg_wait": 1.017455808080808
+        }
+      },
+      "optimal_value_at_least_greedy": 24
+    },
+    "absence": {
+      "holdout": {
+        "seed": 271,
+        "capacity": 3,
+        "absence": "A3",
+        "methods": {
+          "greedy": {
+            "scheduled": 77,
+            "total_cases": 144,
+            "captured_value": 5233,
+            "total_value": 7272,
+            "slots": 81,
+            "utilization": 0.9506172839506173,
+            "avg_wait": 0.6883116883116883,
+            "unscheduled_reasons": {
+              "Competing demand": 66,
+              "Independence restriction": 1
+            },
+            "workload": [
+              {
+                "analyst": "A1",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  2
+                ]
+              },
+              {
+                "analyst": "A2",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  3
+                ]
+              },
+              {
+                "analyst": "A3",
+                "days": [
+                  3,
+                  3,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "analyst": "A4",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  2
+                ]
+              },
+              {
+                "analyst": "A5",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  3
+                ]
+              },
+              {
+                "analyst": "A6",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  1
+                ]
+              }
+            ],
+            "by_skill": [
+              {
+                "skill": "financial",
+                "total": 49,
+                "scheduled": 26
+              },
+              {
+                "skill": "privacy",
+                "total": 38,
+                "scheduled": 23
+              },
+              {
+                "skill": "model",
+                "total": 23,
+                "scheduled": 12
+              },
+              {
+                "skill": "procurement",
+                "total": 34,
+                "scheduled": 16
+              }
+            ]
+          },
+          "optimal": {
+            "scheduled": 81,
+            "total_cases": 144,
+            "captured_value": 5731,
+            "total_value": 7272,
+            "slots": 81,
+            "utilization": 1.0,
+            "avg_wait": 0.8395061728395061,
+            "unscheduled_reasons": {
+              "Competing demand": 62,
+              "Independence restriction": 1
+            },
+            "workload": [
+              {
+                "analyst": "A1",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  3
+                ]
+              },
+              {
+                "analyst": "A2",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  3
+                ]
+              },
+              {
+                "analyst": "A3",
+                "days": [
+                  3,
+                  3,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "analyst": "A4",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  3
+                ]
+              },
+              {
+                "analyst": "A5",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  3
+                ]
+              },
+              {
+                "analyst": "A6",
+                "days": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  3
+                ]
+              }
+            ],
+            "by_skill": [
+              {
+                "skill": "financial",
+                "total": 49,
+                "scheduled": 30
+              },
+              {
+                "skill": "privacy",
+                "total": 38,
+                "scheduled": 20
+              },
+              {
+                "skill": "model",
+                "total": 23,
+                "scheduled": 11
+              },
+              {
+                "skill": "procurement",
+                "total": 34,
+                "scheduled": 20
+              }
+            ]
+          }
+        }
+      },
+      "replicated_means": {
+        "greedy": {
+          "scheduled": 79.29166666666667,
+          "captured_value": 5431.416666666667,
+          "utilization": 0.9789094650205761,
+          "avg_wait": 0.7278224700291703
+        },
+        "optimal": {
+          "scheduled": 80.91666666666667,
+          "captured_value": 5919.541666666667,
+          "utilization": 0.9989711934156379,
+          "avg_wait": 0.9154034484554877
+        }
+      },
+      "optimal_value_at_least_greedy": 24
+    },
+    "tight": {
+      "holdout": {
+        "seed": 271,
+        "capacity": 2,
+        "absence": "none",
+        "methods": {
+          "greedy": {
+            "scheduled": 60,
+            "total_cases": 144,
+            "captured_value": 4403,
+            "total_value": 7272,
+            "slots": 60,
+            "utilization": 1.0,
+            "avg_wait": 0.8333333333333334,
+            "unscheduled_reasons": {
+              "Competing demand": 84
+            },
+            "workload": [
+              {
+                "analyst": "A1",
+                "days": [
+                  2,
+                  2,
+                  2,
+                  2,
+                  2
+                ]
+              },
+              {
+                "analyst": "A2",
+                "days": [
+                  2,
+                  2,
+                  2,
+                  2,
+                  2
+                ]
+              },
+              {
+                "analyst": "A3",
+                "days": [
+                  2,
+                  2,
+                  2,
+                  2,
+                  2
+                ]
+              },
+              {
+                "analyst": "A4",
+                "days": [
+                  2,
+                  2,
+                  2,
+                  2,
+                  2
+                ]
+              },
+              {
+                "analyst": "A5",
+                "days": [
+                  2,
+                  2,
+                  2,
+                  2,
+                  2
+                ]
+              },
+              {
+                "analyst": "A6",
+                "days": [
+                  2,
+                  2,
+                  2,
+                  2,
+                  2
+                ]
+              }
+            ],
+            "by_skill": [
+              {
+                "skill": "financial",
+                "total": 49,
+                "scheduled": 20
+              },
+              {
+                "skill": "privacy",
+                "total": 38,
+                "scheduled": 15
+              },
+              {
+                "skill": "model",
+                "total": 23,
+                "scheduled": 11
+              },
+              {
+                "skill": "procurement",
+                "total": 34,
+                "scheduled": 14
+              }
+            ]
+          },
+          "optimal": {
+            "scheduled": 60,
+            "total_cases": 144,
+            "captured_value": 4706,
+            "total_value": 7272,
+            "slots": 60,
+            "utilization": 1.0,
+            "avg_wait": 0.95,
+            "unscheduled_reasons": {
+              "Competing demand": 84
+            },
+            "workload": [
+              {
+                "analyst": "A1",
+                "days": [
+                  2,
+                  2,
+                  2,
+                  2,
+                  2
+                ]
+              },
+              {
+                "analyst": "A2",
+                "days": [
+                  2,
+                  2,
+                  2,
+                  2,
+                  2
+                ]
+              },
+              {
+                "analyst": "A3",
+                "days": [
+                  2,
+                  2,
+                  2,
+                  2,
+                  2
+                ]
+              },
+              {
+                "analyst": "A4",
+                "days": [
+                  2,
+                  2,
+                  2,
+                  2,
+                  2
+                ]
+              },
+              {
+                "analyst": "A5",
+                "days": [
+                  2,
+                  2,
+                  2,
+                  2,
+                  2
+                ]
+              },
+              {
+                "analyst": "A6",
+                "days": [
+                  2,
+                  2,
+                  2,
+                  2,
+                  2
+                ]
+              }
+            ],
+            "by_skill": [
+              {
+                "skill": "financial",
+                "total": 49,
+                "scheduled": 21
+              },
+              {
+                "skill": "privacy",
+                "total": 38,
+                "scheduled": 16
+              },
+              {
+                "skill": "model",
+                "total": 23,
+                "scheduled": 8
+              },
+              {
+                "skill": "procurement",
+                "total": 34,
+                "scheduled": 15
+              }
+            ]
+          }
+        }
+      },
+      "replicated_means": {
+        "greedy": {
+          "scheduled": 59.75,
+          "captured_value": 4467.5,
+          "utilization": 0.9958333333333335,
+          "avg_wait": 0.8359398337554387
+        },
+        "optimal": {
+          "scheduled": 59.958333333333336,
+          "captured_value": 4798.125,
+          "utilization": 0.9993055555555556,
+          "avg_wait": 1.0048140301318267
+        }
+      },
+      "optimal_value_at_least_greedy": 24
+    }
+  }
+}
